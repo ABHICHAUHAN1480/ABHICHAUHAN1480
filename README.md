@@ -14,7 +14,7 @@
 
 ### 🧑‍💻 About me
 
-- 🔭 Software Engineer at **Ethara AI**, working on an automated evaluation framework for AI coding agents: benchmarking, patch validation across real open-source repos, and containerized test pipelines.
+- 🔭 Software Engineer at **Ethara AI**: I design multi-turn benchmark tasks for AI agents and run agent trajectories to find where frontier models fail, and I work on an automated evaluation framework for AI coding agents (benchmarking, patch validation across real open-source repos, containerized test pipelines).
 - 🌐 I build full-stack web apps with **React, Node.js, Express and MongoDB**, plus the occasional FastAPI / Python service.
 - 🎓 B.Tech in Computer Science & Artificial Intelligence, GL Bajaj Institute of Technology and Management (2022–2026).
 - 🧩 I practise Data Structures & Algorithms on LeetCode, GeeksforGeeks and CodeChef.
